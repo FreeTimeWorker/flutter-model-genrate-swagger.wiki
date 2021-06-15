@@ -1,0 +1,2 @@
+常规的api开发中，我会为接口提供swagger文档，通过http[s]://host/swagger/index.html，这个地址可以很轻松的对每个接口做最简单的测试，swagger.json通常位于 http[s]://host/swagger/v1/swagger.json,
+swagger.json通常分为五块，info、openapi、paths、components、security,本工具中解析的是components中的内容，在components中主要描述了所有接口中使用到的所有类型的信息，包括字段名称，字段类型，是否为空，这些，如果是子类的话，会标识它具体的类型。这些信息是我们可以通过swagger.json去生成model的先决条件。
